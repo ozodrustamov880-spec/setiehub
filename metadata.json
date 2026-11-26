@@ -1,0 +1,6 @@
+{
+  "name": "SiteHub — Tayyor Web-Saytlar Bozori Platformasi",
+  "description": "SiteHub loyihasining to'liq professional backend tizimi: REST API, Supabase & PostgreSQL arxitekturasi, Click/Payme to'lovlari, buyurtmalar, developer & admin panellari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

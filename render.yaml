@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: sitehub-backend
+    env: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: ADMIN_EMAIL
+        value: ozodrustamov880@gmail.com
+      - key: JWT_SECRET
+        value: sitehub_jwt_super_secure_secret_key_2026_xyz
